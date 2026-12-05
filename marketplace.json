@@ -1,0 +1,13 @@
+{
+  "name": "roblox-development-skills",
+  "owner": {
+    "name": "sadshori"
+  },
+  "plugins": [
+    {
+      "name": "roblox-development-skills",
+      "source": "./",
+      "description": "Ten Roblox development skills for creature games."
+    }
+  ]
+}
